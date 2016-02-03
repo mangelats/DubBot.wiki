@@ -2,26 +2,26 @@
 `User` is an object that represents a user.
 
 ## Properties
-### `username`
+#### `username`
 User's username in chat.
 
-### `name`
+#### `name`
 User's display name. Maybe an empty string.
 
 ## Functions
-### `kick()`
+#### `kick()`
 Kicks the user out of the room.
 
-### `mute(time)`
+#### `mute(time)`
 Mutes the user for `time` minutes. If `time` is zero (0) or undefined, then it will ban it undefinetly.
 
-### `unmute()`
+#### `unmute()`
 Unmutes this user.
 
-### `ban(time)`
+#### `ban(time)`
 Bans the user for `time` minutes. If `time` is zero (0) or undefined, then it will ban it undefinetly.
 
-### `unban()`
+#### `unban()`
 Unbans this user.
 
 
