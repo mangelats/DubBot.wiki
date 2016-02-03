@@ -41,8 +41,8 @@ bot.on('connected', funcion(){
 });
 ```
 The existing events are the following:
- - `connected` Called after the bot logged in and connected correctly.
- - `disconnected` Called when the bot is disconnected from the pubnub room. You must not try to restart if the reconnection is automatic (true by deffault).
+ - `connect` Called after the bot logged in and connected correctly.
+ - `disconnect` Called when the bot is disconnected from the pubnub room. You must not try to restart if the reconnection is automatic (true by deffault).
  - `chat-message` Called when a user sends a message to the chat. It has as unique argument a [Message](https://github.com/copying/dub-bot/wiki/Message) object. If it is a registred command, it won't be triggered.
  - `song-change` Called after a new song is being played. It has as unique argument a [Song](https://github.com/copying/dub-bot/wiki/Song) object.
 
