@@ -1,9 +1,10 @@
 [Home](https://github.com/copying/dub-bot/wiki)
 <details open>
-<summary>dub-bot</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Events](https://github.com/copying/dub-bot/wiki/Events)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Objects](https://github.com/copying/dub-bot/wiki/Objects)<br>
+<summary>[dub-bot](https://github.com/copying/dub-bot/wiki/dub-bot)</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[User](https://github.com/copying/dub-bot/wiki/User)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Message](https://github.com/copying/dub-bot/wiki/Message)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Song](https://github.com/copying/dub-bot/wiki/Song)<br>
 </details>
 <details open>
-<summary>dubtrack API</summary>
+<summary>dubtrack protocol</summary>
 </details>
