@@ -1,6 +1,6 @@
-# Welcome
 This wiki is under construction.
 
+# Welcome
 This wiki has two differentiated parts:
 
 #### [dub-bot reference](https://github.com/copying/dub-bot/wiki/dub-bot)
