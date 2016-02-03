@@ -23,9 +23,12 @@ The bot needs to be started which is done by:
 ```js
 bot.start('username', 'password', 'room', automaticReconnect);
 ```
-Obviously change 'username', 'passwrod' and 'room' for the desired values. The last argument is Boolean and optional (the default is true). If it is true, if for some reason the bot is disconnected from the room (usually bad connection or some error) it automatically reconnects.
+Obviously change 'username', 'passwrod' and 'room' for the desired values.
+
 Notice that room can be the url (the part after the /join/) or the ID (most probably you'll have the url).
 Also thi last line is better if it's called after the bot has all the commands and events.
+
+The last argument is Boolean and optional (the default is true). If it is true, if for some reason the bot is disconnected from the room (usually bad connection) it automatically tries to reconnect after 5 seconds (but then you shouldn't reconnect manually).
 
 
 ## Listening to events
