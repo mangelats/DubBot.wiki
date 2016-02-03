@@ -2,7 +2,7 @@
 
 dub-bot is a small API made to allow people to make bots with node js without having to go through the pain of handeling the connection.
 
-This bot must be mod to call some functions. Otherwise it may break.
+This bot must be mod to call some functions (basically have permision for what you try to do). Otherwise it may crash.
 
 ## Install
 
@@ -84,5 +84,15 @@ To send a message simply use the `say` function. Be sure to be connected before 
 ```js
 bot.on('connected', function(){
    bot.say("Hello everyone!"); 
+});
+```
+
+## Current song that's being played
+
+To get the current song use `currentSong` property. It is a [Song](https://github.com/copying/dub-bot/wiki/Song) object.
+```js
+bot.addCommand('!skip', 8, function(){
+    bot.say("Skipping song.");
+    bot.currentSong.skip(); 
 });
 ```
