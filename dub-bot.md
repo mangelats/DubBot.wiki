@@ -25,15 +25,15 @@ bot.start('username', 'password', 'room', automaticReconnect);
 ```
 Obviously change 'username', 'passwrod' and 'room' for the desired values.
 
-Notice that room can be the url (the part after the /join/) or the ID (most probably you'll have the url).
+Notice that room can be the url (the part after the /join/) or the ID (usually it's the first one).
 Also thi last line is better if it's called after the bot has all the commands and events.
 
-The last argument is Boolean and optional (the default is true). If it is true, if for some reason the bot is disconnected from the room (usually bad connection) it automatically tries to reconnect after 5 seconds (but then you shouldn't reconnect manually).
+The last argument is Boolean and optional (the default is true). If it is true, in case that, some reason, the bot is disconnected from the room (usually because of bad connection to the server); it automatically tries to reconnect after 5 seconds (but then you shouldn't try to do it manually).
 
 
 ## Listening to events
 
-`dub-bot` inherits `events` package. And as so, it follows its syntaxis (even though different arguments are passed depending of the event).
+`dub-bot` inherits the `events` package. And because of that, it follows its syntaxis (even though different arguments are passed depending of the event).
 
 ```js
 bot.on('connected', funcion(){
@@ -55,7 +55,7 @@ bot.addCommand(command_name, cooldown, func);
 ```
 
 As you can see it has three (3) arguments:
- 1. The name of the command (MUST start with !).
+ 1. The name of the command (MUST start with an exclamation mark [!]).
  2. The cooldown for that specific command in seconds.
  3. The funcion that will be called if the command is triggered. Two (2) arguments will be sended when called: args (the different parts separed in spaces, really similar to the argc + argv of a main function in C/C++) and a Message object which contains extra information.
 
@@ -67,7 +67,7 @@ bot.addCommand('!ping', 0, function(args, message){
     // This will say through chat "@<username-of-who-sended-the-message> !pong"
 });
 ```
-The function `say` and the property `sender` are explained later in this page and at [Message](https://github.com/copying/dub-bot/wiki/Message) respectly.
+The function `say` and the property `sender` are explained in the following part and at [Message](https://github.com/copying/dub-bot/wiki/Message) respectly.
 
 It is also possible to assign the same function to multiple commands but they will have independent cooldown timers.
 ```js
@@ -78,3 +78,11 @@ bot.addCommand('!information', 10, showInfo);
 bot.addCommand('!info', 10, showInfo);
 ```
 
+## Sending a message to a room
+
+To send a message simply use the `say` function. Be sure to be connected before sending anything.
+```js
+bot.on('connected', function(){
+   bot.say("Hello everyone!"); 
+});
+```
