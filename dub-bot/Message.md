@@ -2,17 +2,17 @@
 `Message` is an Object that represents a sended chat message.
 
 ## Properties
-### `time`
+#### `time`
 A `Date` object with the time it was sended.
 
-### `sender`
+#### `sender`
 A [`User`](https://github.com/copying/dub-bot/wiki/User) object. It's the person who sent the message.
 
-### `content`
+#### `content`
 The message itself
 
 ## Functions
-### `delete()`
+#### `delete()`
 Removes the message from the chat.
 
 
