@@ -3,20 +3,20 @@
 `Song` is an object that represents a song.
 
 ## Properties
-### `name`
+#### `name`
 It's the song title.
 
-### `permalink`
+#### `permalink`
 It's a permanent link to the song. (Still not implemented for SoundCloud)
 
 ## Functions
-## `skip()`
+#### `skip()`
 Skips this song (if it's being played).
 
-## `updub()`
+#### `updub()`
 Updubs the song (dubtrack points system).
 
-## `downdub()`
+#### `downdub()`
 Downdubs the song (dubtrack points system).
 
 ## Implicit conversion
