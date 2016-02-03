@@ -1,8 +1,8 @@
 [Home](https://github.com/copying/dub-bot/wiki)
 <details>
 <summary>dub-bot</summary>
-[Events](https://github.com/copying/dub-bot/wiki/Events)<br>
-[Objects](https://github.com/copying/dub-bot/wiki/Objects)<br>
+    [Events](https://github.com/copying/dub-bot/wiki/Events)<br>
+    [Objects](https://github.com/copying/dub-bot/wiki/Objects)<br>
 </details>
 <details>
 <summary>dubtrack</summary>
