@@ -5,5 +5,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Objects](https://github.com/copying/dub-bot/wiki/Objects)<br>
 </details>
 <details open>
-<summary>dubtrack</summary>
+<summary>dubtrack API</summary>
 </details>
