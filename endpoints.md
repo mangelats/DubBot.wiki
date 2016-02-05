@@ -12,7 +12,7 @@
  - Unfollow `DELETE /user/{userid}/following`
  - Followers `GET /user/{userid}/follows`
 
-## User playlist
+## Playlists
  - Playlist list `GET /playlist`
  - Make new `POST /playlist`
  - Delete `DELETE /playlist/{playlistid}`
@@ -39,7 +39,8 @@
  - Set user role `POST /chat/{roleid}/{roomid}/user/{userid}`
 
 ## Room queue
- - Queue `GET room/{roomid}/playlist/details`
+ - Queue `GET room/{roomid}/playlist`
+ - Queue details `GET room/{roomid}/playlist/details`
  - Current song `GET room/{roomid}/playlist/active`
  - Current song's dubs `GET room/{roomid}/playlist/active/dubs`
  - Skip song `POST chat/skip/{roomid}/{songid}`
@@ -52,6 +53,8 @@
 ## Room user's queue
  - Queue `GET user/session/room/{roomid}/queue`
  - Add song `POST room/{roomid}/playlist`
+ - Delete song `DELETE room/{roomid}/playlist/{songid}`
+ - Delete all song `DELETE room/{roomid}/playlist`
 
 ## Song
  - Search `GET /song`
