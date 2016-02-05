@@ -49,3 +49,11 @@
 ## Song
  - Search `GET /song`
  - Details `GET song/{songid|songfkid}`
+
+## Private Messages
+ - Open chats `GET /message`
+ - Chat messages `GET/message/{chatid}`
+ - Last message `GET/message/{chatid}/read`
+
+## Miscellanious
+ - Remake connection `/new`
