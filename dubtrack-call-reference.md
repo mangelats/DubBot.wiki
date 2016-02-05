@@ -135,11 +135,10 @@ Form:
 #### Get room's queue
 `GET /user/session/room/{roomid}/queue`
 
-Returns: TO DO
+TO TEST?
 
 
-## Chat
-#### Send a chat
+#### Send a message to the chat
 `POST /chat/{roomid}`
 
 Form:
@@ -148,7 +147,7 @@ Form:
  - `time` the current time
  - `message` message to send
 
-#### Delete message
+#### Delete chat message
 `DELETE /chat/{roomid}/{messageid}`
 
 
