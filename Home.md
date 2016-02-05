@@ -7,4 +7,4 @@ This wiki has two differentiated parts:
 Reference to this API.
 
 #### [dubtrack.fm protocol]()
-dubtrack.fm protocol reference. It was really hard to find everything so I don't want more people that tries to make an application to have to look for the same again.
+Dubtrack.fm protocol reference. Contains references about the calls and PubNub's messages.
