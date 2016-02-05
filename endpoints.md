@@ -41,11 +41,14 @@
 ## Room queue
  - Queue `GET room/{roomid}/playlist/details`
  - Skip song `POST chat/skip/{roomid}/{songid}`
- - Pause user `PUT room/{roomid}/queue/user/{userid}/pause`
+ - Reorder `POST room/{roomid}/queue/order`
 
 ## Room user's queue
  - Queue `GET user/session/room/{roomid}/queue`
  - Add song `POST room/{roomid}/playlist`
+ - Pause/play `PUT room/{roomid}/queue/user/{userid}/pause`
+ - Remove user's song `DELETE room/{roomid}/queue/user/{userid}`
+ - Remove DJ (remove all its songs) `DELETE room/{roomid}/queue/user/{userid}/all`
 
 ## Song
  - Search `GET /song`
@@ -58,5 +61,5 @@
  - New PM room `POST /message`
  - Send PM `POST /message/{pmid}`
 
-## Miscellanious
+## Miscellaneous
  - Remake connection `GET /new`
