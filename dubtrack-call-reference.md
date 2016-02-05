@@ -208,13 +208,13 @@ Returns: TO DO
 Form:
  - `name` Playlist's name
 
-#### Get playlist's songs
-`GET /playlist/{playlistid}`
-
-Returns: List of objects like the following: TO DO
+Returns: TO DO
 
 #### Delete playlist
 `DELETE /playlist/{playlistid}`
+
+#### Get playlist's songs
+`GET /playlist/{playlistid}/songs
 
 #### Add song to the playlist
 `POST /playlist/{playlistid}/songs`
