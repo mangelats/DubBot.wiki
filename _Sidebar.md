@@ -6,5 +6,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Song](https://github.com/copying/dub-bot/wiki/Song)<br>
 </details>
 <details open>
-<summary>dubtrack protocol</summary>
+<summary>[dubtrack protocol](https://github.com/copying/dub-bot/wiki/dubtrack-protocol)</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack.fm API call reference](https://github.com/copying/dub-bot/wiki/dubtrack-call-reference)<br>
 </details>
