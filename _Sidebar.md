@@ -7,6 +7,6 @@
 </details>
 <details open>
 <summary>[dubtrack protocol](https://github.com/copying/dub-bot/wiki/dubtrack-protocol)</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack.fm API call reference](https://github.com/copying/dub-bot/wiki/dubtrack-call-reference)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack.fm PubNub messages reference](https://github.com/copying/dub-bot/wiki/dubtrack-pubnub-reference)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call reference](https://github.com/copying/dub-bot/wiki/dubtrack-call-reference)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack PubNub reference](https://github.com/copying/dub-bot/wiki/dubtrack-pubnub-reference)<br>
 </details>
