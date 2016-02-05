@@ -13,7 +13,7 @@
  - Followers `GET /user/{userid}/follows`
 
 ## User playlist
- - Details `GET /playlist`
+ - Playlist list `GET /playlist`
  - Make new `POST /playlist`
  - Delete `DELETE /playlist/{playlistid}`
  - Songs `GET /playlist/{playlistid}/songs`
@@ -36,15 +36,16 @@
  - Unmute user `DELETE chat/mute/{roomid}/user/{userid}`
  - Ban user `POST chat/ban/{roomid}/user/{userid}`
  - Unban user `DELETE chat/ban/{roomid}/user/{userid}`
- - Set user role `/chat/{roleid}/{roomid}/user/{userid}`
+ - Set user role `POST /chat/{roleid}/{roomid}/user/{userid}`
 
 ## Room queue
- - Skip song `chat/skip/{roomid}/{songid}`
+ - Queue `GET room/{roomid}/playlist/details`
+ - Skip song `POST chat/skip/{roomid}/{songid}`
+ - Pause user `PUT room/{roomid}/queue/user/{userid}/pause`
 
-## Room user's queue (aka room playlist)
- - Get queue `GET room/{roomid}/playlist`
- - Get queue with details `GET room/{roomid}/playlist/details`
-
+## Room user's queue
+ - Queue `GET user/session/room/{roomid}/queue`
+ - Add song `POST room/{roomid}/playlist`
 
 ## Song
  - Search `GET /song`
@@ -52,8 +53,10 @@
 
 ## Private Messages
  - Open chats `GET /message`
- - Chat messages `GET/message/{chatid}`
+ - Chat details (including messages) `GET/message/{chatid}`
  - Last message `GET/message/{chatid}/read`
+ - New PM room `POST /message`
+ - Send PM `POST /message/{pmid}`
 
 ## Miscellanious
- - Remake connection `/new`
+ - Remake connection `GET /new`
