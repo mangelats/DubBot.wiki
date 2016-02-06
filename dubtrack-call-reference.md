@@ -1,5 +1,4 @@
 # Protocol Reference
-## Introduction
 This article is a list of all the found calls to teh dubtrack.fm server.
 
 There are still missing most of returned objects (but it is written that they return one).
