@@ -29,7 +29,7 @@ This page only contains a list of endpoints. The ful reference [can be found her
  - Room users `GET /room/{roomid}/users`
  - Join room  none (uses PubNub)
  - Leave room `DELETE /room/{roomid}/users`
- - Update room `PUT /room/{roomid}/users`
+ - Update room `PUT /room/{roomid}`
  - Send chat message `POST /chat/{roomid}`
  - Delete chat message `DELETE /chat/{roomid}/{messageid}`
 
