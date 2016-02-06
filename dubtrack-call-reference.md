@@ -210,6 +210,13 @@ Object with the information about the room.
 
 **Warning:** Every user can have a maximum of 5 rooms which at the moment can't be deleted.
 
+#### Update room
+`PUT /room/{roomid}`
+
+**Form**
+
+Object of the new data of the room.
+
 
 #### Room details
 `GET /room/{roomid|roomUrl}`
@@ -225,15 +232,14 @@ Object with the information about the room.
 
 Array of user objects.
 
+#### Room user details
+`GET /room/{roomid}/users/{userid}`
+
+**Returns**
+Object with information about this user in this room (user's information, dubs, how many times his songs had been skipped, etc.)
+
 #### Leave room
 `DELETE /room/{roomid}/users`
-
-#### Update room
-`PUT /room/{roomid}`
-
-**Form**
-
-Object of the new data of the room.
 
 #### Send chat message
 `POST /chat/{roomid}`
