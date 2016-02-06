@@ -28,7 +28,7 @@ This page only contains a list of endpoints. The ful reference [can be found her
  - Update room `PUT /room/{roomid}`
  - Room details `GET /room/{roomid|roomUrl}`
  - Room users `GET /room/{roomid}/users`
- - Room user details (even if disconnected) `GET /room/{roomid}/users/{userid}`
+ - Room user details `GET /room/{roomid}/users/{userid}`
  - Join room  none (uses PubNub)
  - Leave room `DELETE /room/{roomid}/users`
  - Send chat message `POST /chat/{roomid}`
