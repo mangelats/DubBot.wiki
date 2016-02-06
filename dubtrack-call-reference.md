@@ -395,7 +395,7 @@ Song object (obviouly with all the details).
 
 List of the open conversations.
 
-#### New PM room
+#### New conversation room
 `POST /message`
 
 **Form**
@@ -408,7 +408,7 @@ List of the open conversations.
 
 Number of unread conversations.
 
-#### Chat details (and messages)
+#### Conversation details (and messages)
 `GET/message/{conversationid}`
 
 **Returns**
