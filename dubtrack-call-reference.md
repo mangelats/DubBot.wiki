@@ -1,7 +1,10 @@
 # Protocol Reference
 ## Introduction
+This article is a list of all the found calls to teh dubtrack.fm server.
 
-## Table of contents
+There are still missing most of returned objects (but it is written that they return one).
+
+For a list of endpoints you can [follow this link]() (it is in the exact same order so it's also usefull to find a specific call).
 
 ## Account
 #### Log in
