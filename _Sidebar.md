@@ -8,5 +8,6 @@
 <details open>
 <summary>[dubtrack protocol](https://github.com/copying/dub-bot/wiki/dubtrack-protocol) (any language)</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call reference](https://github.com/copying/dub-bot/wiki/dubtrack-call-reference)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call endpoints](https://github.com/copying/dub-bot/wiki/endpoints)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack PubNub reference](https://github.com/copying/dub-bot/wiki/dubtrack-pubnub-reference)<br>
 </details>
