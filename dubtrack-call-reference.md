@@ -1,151 +1,249 @@
-# Dubtrack.fm API Call Reference
-Warning: This page is under construction. If it says TO TEST it means it hasn't been tested yet. If it says TO DO means that it has been tested but the part in question has not been written (usually, if not all, are big returned objects [still thinking how to add them]).
+# Protocol Reference
+## Introduction
+Reference of all the found calls to do to the dubtrack server.
 
-This is a reference of all the calls that can be done to `https://api.dubtrack.fm/` (yes, it's `https`. Don't forget the S).
+This has to be polished (some returned objects are not written down) but all the requests has been tested while this file was being made. Any error found, please leave an Issue in this project.
+
+## Table of contents
 
 ## Account
 #### Log in
 `POST /auth/dubtrack`
-
-Form:
- - `username`
- - `password`
-
-*Note:* save the cookies generated (it contains the login token required in any other operation!)
+ - username
+ - password
 
 #### Log out
 `GET /auth/logout`
 
-#### Get basic information about the logged in user
+#### Basic info
+Gets your information
+
 `GET /auth/session`
 
-Returns:
- - `_id` Your user's id. Defines who are you.
- - `username` Your username
+**Returns**
+```js
+//Everything without comment are ignored
+//The only exception is for sending a PM
+{
+	"_force_updated":<Number>,
+	"userInfo":{
+		"_id":<String>, //this is userInfo id (not users so not used)
+		"userid":<String>, //user id
+		"__v":0
+	},
+	"_id": <String>, //user object id (the same as user id)
+	"username":<String>, //username
+	"status":1, //?
+	"roleid":<Number>, //id of the permissions you have
+	"dubs":0,	//dubs you have
+	"created":<Number>, //time where the account was created
+	"profileImage":{
+		"public_id":<String>,
+		"version":<Number>,
+		"width":<Number>,
+		"height":<Number>,
+		"format":"png",
+		"resource_type":
+		"image",
+		"tags":[],
+		"bytes":<Number>,
+		"type":"upload",
+		"etag":<String>,
+		"url":<url>,
+		"secure_url":<url>
+	},
+	"__v":0
+}
+```
 
 
 
 
 ## User
-#### Get user's information
+#### Info
 `GET /user/{userid|username}`
 
-Returns: TO DO
-<details><summary>**[Big object]**</summary></details>
+**Returns**
+```js
+{
+	"userInfo":{
+		"_id":<String>, //this is userInfo id (not users so not used)
+		"userid":<String>, //user id
+		"__v":0
+	},
+	"_id":<String>, //user id
+	"username":<String>, //username
+	"status":1,
+	"roleid":1,
+	"dubs":0,
+	"created":<Number>, //time where the account was created
+	"profileImage":{
+		"public_id":<String>,
+		"version":<Number>,
+		"width":<Number>,
+		"height":<Number>,
+		"format":"png",
+		"resource_type":"image",
+		"tags":[],
+		"bytes":321903,
+		"type":"upload",
+		"etag":<String>,
+		"url":<url>,
+		"secure_url":<url>
+	},
+	"__v":0
+}
+```
 
-#### Get user's avatar
-`GET /user/{userid}/image`
+#### Image
+`GET /user/{userid}/image` (normal size)
 
-`GET /user/{userid}/image/large`
+`GET /user/{userid}/image/large` (large size)
 
-Redirects to the avatar file.
+**Redirects**
+To the image file.
 
-#### Get people which are followed by this user
+#### Following
 `GET /user/{userid}/following`
 
-Returns: TO DO
+**Array of Object**
+```js
+//Array of this types of objects
+{
+	"_id":<String>, //object id (should be ignored)
+	"userid":<String>, //follower id
+	"following":<String>, //followed id
+	"created":<Number>, //When the follower followed him 
+	"__v":0
+}
+```
 
-#### Follow user
+#### Follow
 `POST /user/{userid}/following`
 
-#### Unfollow user
+#### Unfollow
 `DELETE /user/{userid}/following`
 
-#### Get people that this user follows
+#### Followers
 `GET /user/{userid}/follows`
 
-Returns: TO DO
+**Returns array of**
+```js
+//Array of this types of objects
+{
+	"_id":<String>, //object id (should be ignored)
+	"userid":<String>, //follower id
+	"following":<String>, //followed id
+	"created":<Number>, //When the follower followed him 
+	"__v":0
+}
+```
 
-#### Kick user
-`POST chat/kick/{roomid}/user/{userid}`
 
-Form:
- - `realTimeChannel` the PubNub chat channel
- - `message` optional message sent to the user kicked
 
-#### Mute user
-`POST chat/mute/{roomid}/user/{userid}`
 
-Form:
- - `realTimeChannel` the PubNub chat channel
 
-#### Unmute user
-`DELETE chat/mute/{roomid}/user/{userid}`
+## Playlists
+#### Playlist list
+`GET /playlist`
 
-Form:
- - `realTimeChannel` the PubNub chat channel
+**Returns array of**
+```js
+{
+	"_id":<String>, //playlist id
+	"name":<String>, //playlist name
+	"status":1, //??? (provable internal)
+	"removed":<Boolean>,
+	"isPublic":<Boolean>,
+	"created":<Number>, //time where it was created
+	"type":<String>, //If it's an imported playlist, if it's from 'youtube' or 'soundcloud'. null otherwise.
+	"fkid":<String>, //If it's an imported playlist, id from the original site. null otherwise.
+	"userid":<String>, //user id of who has it
+	"__v":0,
+	"totalItems":<Number> //Total number of items the playlist has
+}
+```
 
-#### Ban user
-`POST chat/ban/{roomid}/user/{userid}`
+#### Make new
+`POST /playlist`
 
-Form:
- - `realTimeChannel` the PubNub chat channel
+**Form**
+ - `name` playlist name
+ - `isPublic` if the playlist is public (used?)
 
-#### Unban user
-`DELETE chat/ban/{roomid}/user/{userid}`
+#### Delete
+`DELETE /playlist/{playlistid}`
 
-Form:
- - `realTimeChannel` the PubNub chat channel
+#### Songs
+`GET /playlist/{playlistid}/songs`
 
+**Form**
+ - `page` (optional) page of the playlist
+ - `name` (optional) name filter
+
+#### Add song
+`POST /playlist/{playlistid}/songs`
+
+**Form**
+ - `type` 'youtube' or 'soundcloud'
+ - `fkid` id of the song (depens if it is from souncloud or youtube)
+
+#### Remove song
+`REMOVE /playlist/{playlistid}/songs/{songid}`
 
 
 
 
 ## Room
-#### Get a list of aviable rooms.
+#### Global aviable list
 `GET /room`
 
-Returns: TO TEST
+**Returns**
 
-#### Create a room
+Array of objects with the information about the room (quite a lot!).
+
+**Warning:** Every user can have a maximum of 5 rooms which at the moment can't be deleted.
+
+#### Create room:
 `POST /room`
 
-TO TEST
+**Form**
 
-#### Get room's details
+Object with the information about the room.
+
+
+#### Room details
 `GET /room/{roomid|roomUrl}`
 
-This is also used to get the room id when having the room url (the part after dubtrack.fm/join/). To join a room it uses PubNub. More information [here] TO LINK
+**Returns**
 
-Returns: TO TEST
+Object with the information about the room.
 
-
-#### Get room's user list
+#### Room users
 `GET /room/{roomid}/users`
 
-returns: TO DO
+**Returns**
 
-#### Leave the room
+Array of user objects.
+
+#### Leave room
 `DELETE /room/{roomid}/users`
 
-This is done after leaving the PubNub channel.
+#### Update room
+`PUT /room/{roomid}/users`
 
-#### Get current song
-`GET /room/{roomid}/playlist/active`
+**Form**
 
-Returns: TO TEST
+Object of the new data of the room.
 
-#### Set the current song
-`POST /room/{roomid}/playlist/active`
-
-Form:
- - `fkid` ID fro youtube/soundcloud (the clear example is YouTube: the value after "watch?v=" or "youtu.be/")
- - `type` `youtube` or `sondcloud`
-
-#### Get room's queue
-`GET /user/session/room/{roomid}/queue`
-
-TO TEST?
-
-
-#### Send a message to the chat
+#### Send chat message
 `POST /chat/{roomid}`
 
-Form:
- - `type` must be `chat-message`
- - `realTimeChannel` the PubNub's channel
- - `time` the current time
- - `message` message to send
+**Form**
+ - `message`
+ - `time` current time
+ - `realTimeChannel` NubPub chat id
+ - `type` must be 'chat-message'
 
 #### Delete chat message
 `DELETE /chat/{roomid}/{messageid}`
@@ -153,75 +251,171 @@ Form:
 
 
 
+## Room moderation
+#### Kick user
+`POST chat/kick/{roomid}/user/{userid}`
 
+#### Mute user
+`POST chat/mute/{roomid}/user/{userid}`
+
+#### Unmute user
+`DELETE chat/mute/{roomid}/user/{userid}`
+
+#### Ban user
+`POST chat/ban/{roomid}/user/{userid}`
+
+#### Unban user
+`DELETE chat/ban/{roomid}/user/{userid}`
+
+#### Set user role
+`POST /chat/{roleid}/{roomid}/user/{userid}`
+
+
+
+## Room queue
+#### Queue 
+`GET room/{roomid}/playlist`
+
+**Returns**
+
+Array of Song objects (the order is the queue order).
+
+#### Queue details 
+`GET room/{roomid}/playlist/details`
+
+**Returns**
+
+Array of Song objects with details (the order is the queue order).
+
+#### Current song 
+`GET room/{roomid}/playlist/active`
+
+**Returns**
+A Song object.
+
+#### Current song's dubs 
+`GET room/{roomid}/playlist/active/dubs`
+
+**Returns**
+TO DO 
+
+#### Skip song 
+`POST chat/skip/{roomid}/{songid}`
+
+#### Reorder 
+`POST room/{roomid}/queue/order`
+
+**Form**
+
+Object with the new order.
+
+#### Remove user's song 
+`DELETE room/{roomid}/queue/user/{userid}`
+
+#### Remove DJ (remove all its songs) 
+`DELETE room/{roomid}/queue/user/{userid}/all`
+
+#### Pause/play 
+`PUT room/{roomid}/queue/user/{userid}/pause`
+
+#### Vote 
+`POST room/{roomid}/playlist/{songid}/dubs`
+
+**Form**
+ - `type` 'updub' or 'downdub'
+
+
+
+
+## Room user's queue
+#### Queue
+`GET user/session/room/{roomid}/queue`
+
+**Returns**
+
+Array of Songs of the queue (in order).
+
+#### Add song
+`POST room/{roomid}/playlist`
+
+**Form**
+ - `type` 'youtube' or 'soundcloud'
+ - `fkid` id of the song (depens if it is from souncloud or youtube)
+
+#### Delete song
+`DELETE room/{roomid}/playlist/{songid}`
+
+#### Delete all song
+`DELETE room/{roomid}/playlist`
+
+#### Lock/Unlock queue
+`POST /room/{roomid}/lockQueue`
+ - `lockQueue` '0' or '1' ('1' is to lock, '0' to unlock)
 
 
 
 
 ## Song
-#### Search for a song
+#### Search
 `GET /song`
 
-Form:
- - `title`: Title to search.
- - `type`: `youtube` or `soundcloud`
+**Form**
+ - `type` 'youtube' or 'soundcloud'
+ - `name` The searched string
+ - `details` ??? (seems how detailed the information is wanted)
+ - `nextPageToken` Part of the page system.
 
-Returns: TO TEST (not sure if it's a list or a single song)
+**Returns**
 
+Object with information. Once of this is the list of items (result of the search).
 
-#### Get a song details
+#### Details
 `GET song/{songid|songfkid}`
 
-Returns: TO DO
+**REturns**
 
-#### Vote a song (updub o downdub)
-`POST /room/{roomid}/playlist/{songid}/dubs`
-
-`POST /room/{roomid}/playlist/active/dubs` If current song (TO TEST)
-
-Form:
- - `type` `updub` or `downdub`
-
-#### Skip a song
-`POST /chat/skip/{roomid}/{songid}`
-
-Form:
- - `realTimeChannel` the PubNub chat channel
+Song object (obviouly with all the details).
 
 
 
 
+## Private messages
+#### Open chats
+`GET /message`
+
+**Returns**
+
+List of the private chats open.
+
+#### Chat details
+`GET/message/{chatid}`
+
+**Returns**
+
+Details about the private chat, including the messages (which is why it is used for).
+
+#### Last message
+`GET/message/{chatid}/read`
+
+**Returns**
+
+The last message (usefull for chat applications efficiency).
+
+#### New PM room
+`POST /message`
+
+**Form**
+ - `usersid[]` id of the user. This same parameter is used for all the people in the chat (maximum of 10).
+
+#### Send PM
+`POST /message/{privatechatid}`
+ - `message` Message to be sended
+ - `time` current time
 
 
 
+## Miscellaneous
+#### Refresh connection
+This is used by the web client every 30 seconds. It refreshes the keep-alive connection and it might be used to detect who's connected.
 
-
-## Playlist
-#### Get list of playlists
-`GET /playlist`
-
-Returns: TO DO
-
-#### Make a new playlist
-`POST /playlist`
-
-Form:
- - `name` Playlist's name
-
-Returns: TO DO
-
-#### Delete playlist
-`DELETE /playlist/{playlistid}`
-
-#### Get playlist's songs
-`GET /playlist/{playlistid}/songs
-
-#### Add song to the playlist
-`POST /playlist/{playlistid}/songs`
-
-Form:
- - `fkid` ID fro youtube/soundcloud (the clear example is YouTube: the value after "watch?v=" or "youtu.be/")
- - `type` `youtube` or `sondcloud`
-
-#### Remove a song from a playlist
-`REMOVE /playlist/{playlistid}/songs/{songid}`
+`GET /new`
