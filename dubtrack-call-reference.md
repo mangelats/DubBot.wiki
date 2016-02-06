@@ -236,6 +236,7 @@ Array of user objects.
 `GET /room/{roomid}/users/{userid}`
 
 **Returns**
+
 Object with information about this user in this room (user's information, dubs, how many times his songs had been skipped, etc.)
 
 #### Leave room
@@ -296,12 +297,14 @@ Array of Song objects with details (the order is the queue order).
 `GET room/{roomid}/playlist/active`
 
 **Returns**
+
 A Song object.
 
 #### Current song's dubs 
 `GET room/{roomid}/playlist/active/dubs`
 
 **Returns**
+
 TO DO 
 
 #### Skip song 
@@ -377,7 +380,7 @@ Object with information. Once of this is the list of items (result of the search
 #### Details
 `GET song/{songid|songfkid}`
 
-**REturns**
+**Returns**
 
 Song object (obviouly with all the details).
 
