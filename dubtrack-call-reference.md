@@ -229,7 +229,7 @@ Array of user objects.
 `DELETE /room/{roomid}/users`
 
 #### Update room
-`PUT /room/{roomid}/users`
+`PUT /room/{roomid}`
 
 **Form**
 
