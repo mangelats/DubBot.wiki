@@ -387,27 +387,13 @@ Song object (obviouly with all the details).
 
 
 
-## Private messages
+## Private messages (AKA conversations)
 #### Open chats
 `GET /message`
 
 **Returns**
 
-List of the private chats open.
-
-#### Chat details
-`GET/message/{chatid}`
-
-**Returns**
-
-Details about the private chat, including the messages (which is why it is used for).
-
-#### Last message
-`GET/message/{chatid}/read`
-
-**Returns**
-
-The last message (usefull for chat applications efficiency).
+List of the open conversations.
 
 #### New PM room
 `POST /message`
@@ -415,15 +401,32 @@ The last message (usefull for chat applications efficiency).
 **Form**
  - `usersid[]` id of the user. This same parameter is used for all the people in the chat (maximum of 10).
 
-#### Send PM
-`POST /message/{privatechatid}`
+#### Poll for new (unread) messages
+`GET /new`
+
+**Returns**
+
+Number of unread conversations.
+
+#### Chat details (and messages)
+`GET/message/{conversationid}`
+
+**Returns**
+
+Details about the private chat, including the messages (which is why it is used for).
+
+#### Send message
+`POST /message/{conversationid}`
  - `message` Message to be sended
  - `time` current time
 
 
+#### Last message
+`GET/message/{conversationid}/read`
 
-## Miscellaneous
-#### Refresh connection
-This is used by the web client every 30 seconds. It refreshes the keep-alive connection and it might be used to detect who's connected.
+**Returns**
 
-`GET /new`
+The last message (usefull for chat applications efficiency).
+
+#### Mark message as read
+`POST /message/{conversationid}/read`
