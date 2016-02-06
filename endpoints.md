@@ -65,12 +65,11 @@ This page only contains a list of endpoints. The ful reference [can be found her
  - Search `GET /song`
  - Details `GET song/{songid|songfkid}`
 
-## Private Messages
- - Open chats `GET /message`
- - Chat details (including messages) `GET/message/{chatid}`
- - Last message `GET/message/{chatid}/read`
+## Private Messages (AKA conversations)
+ - Open `GET /message`
  - New PM room `POST /message`
- - Send PM `POST /message/{pmid}`
-
-## Miscellaneous
- - Remake connection `GET /new`
+ - Poll for new messages `GET /new`
+ - Details (including messages) `GET/message/{conversationid}`
+ - Send PM `POST /message/{conversationid}`
+ - Last message `GET/message/{conversationid}/read`
+ - Mark message as read `POST /message/{conversationid}/read`
