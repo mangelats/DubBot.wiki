@@ -326,6 +326,9 @@ Object with the new order.
 #### Pause/play 
 `PUT room/{roomid}/queue/user/{userid}/pause`
 
+**Form**
+ - `pause` If it's paused or unpaused ('1' if paused, '0' if not).
+
 #### Vote 
 `POST room/{roomid}/playlist/{songid}/dubs`
 
