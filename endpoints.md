@@ -1,7 +1,9 @@
 # Endpoints
+This page only contains a list of endpoints. The ful reference [can be found here](https://github.com/copying/dub-bot/wiki/dubtrack-call-reference) (They are ordered the exact same way, so this can be used to search for specific calls).
+
 ## Account
  - Log in: `POST /auth/dubtrack`
- - Log out: `POST /auth/logout`
+ - Log out: `GET /auth/logout`
  - Your basic info: `GET /auth/session`
 
 ## User
@@ -25,8 +27,9 @@
  - Create room: `POST /room`
  - Room details `GET /room/{roomid|roomUrl}`
  - Room users `GET /room/{roomid}/users`
- - Join room  - (use PubNub)
+ - Join room  none (uses PubNub)
  - Leave room `DELETE /room/{roomid}/users`
+ - Update room `PUT /room/{roomid}/users`
  - Send chat message `POST /chat/{roomid}`
  - Delete chat message `DELETE /chat/{roomid}/{messageid}`
 
@@ -55,6 +58,7 @@
  - Add song `POST room/{roomid}/playlist`
  - Delete song `DELETE room/{roomid}/playlist/{songid}`
  - Delete all song `DELETE room/{roomid}/playlist`
+ - Lock/Unlock queue `POST /room/{roomid}/lockQueue`
 
 ## Song
  - Search `GET /song`
@@ -66,7 +70,6 @@
  - Last message `GET/message/{chatid}/read`
  - New PM room `POST /message`
  - Send PM `POST /message/{pmid}`
- - Lock queue `POST /room/{roomid}/lockQueue`
 
 ## Miscellaneous
  - Remake connection `GET /new`
