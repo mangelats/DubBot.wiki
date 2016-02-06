@@ -1,8 +1,5 @@
 # Protocol Reference
 ## Introduction
-Reference of all the found calls to do to the dubtrack server.
-
-This has to be polished (some returned objects are not written down) but all the requests has been tested while this file was being made. Any error found, please leave an Issue in this project.
 
 ## Table of contents
 
@@ -202,14 +199,14 @@ To the image file.
 
 Array of objects with the information about the room (quite a lot!).
 
-**Warning:** Every user can have a maximum of 5 rooms which at the moment can't be deleted.
-
 #### Create room:
 `POST /room`
 
 **Form**
 
 Object with the information about the room.
+
+**Warning:** Every user can have a maximum of 5 rooms which at the moment can't be deleted.
 
 
 #### Room details
@@ -324,6 +321,10 @@ Object with the new order.
 **Form**
  - `type` 'updub' or 'downdub'
 
+#### Lock/Unlock queue
+`POST /room/{roomid}/lockQueue`
+ - `lockQueue` '0' or '1' ('1' is to lock, '0' to unlock)
+
 
 
 
@@ -347,10 +348,6 @@ Array of Songs of the queue (in order).
 
 #### Delete all song
 `DELETE room/{roomid}/playlist`
-
-#### Lock/Unlock queue
-`POST /room/{roomid}/lockQueue`
- - `lockQueue` '0' or '1' ('1' is to lock, '0' to unlock)
 
 
 
