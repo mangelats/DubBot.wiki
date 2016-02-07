@@ -261,17 +261,31 @@ Object with information about this user in this room (user's information, dubs, 
 #### Kick user
 `POST chat/kick/{roomid}/user/{userid}`
 
+**Form**
+- `realTimeChannel`
+- `message` message to send with the kick.
+
 #### Mute user
 `POST chat/mute/{roomid}/user/{userid}`
 
 #### Unmute user
 `DELETE chat/mute/{roomid}/user/{userid}`
 
+**Form**
+- `realTimeChannel`
+
 #### Ban user
 `POST chat/ban/{roomid}/user/{userid}`
 
+**Form**
+- `realTimeChannel`
+- `time` time in minuts of the ban
+
 #### Unban user
 `DELETE chat/ban/{roomid}/user/{userid}`
+
+**Form**
+- `realTimeChannel`
 
 #### Set user role
 `POST /chat/{roleid}/{roomid}/user/{userid}`
