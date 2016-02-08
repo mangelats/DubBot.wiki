@@ -102,7 +102,7 @@ Gets your information
 **Redirects**
 To the image file.
 
-#### Following
+#### Followers
 `GET /user/{userid}/following`
 
 **Array of Object**
@@ -122,21 +122,6 @@ To the image file.
 
 #### Unfollow
 `DELETE /user/{userid}/following`
-
-#### Followers
-`GET /user/{userid}/follows`
-
-**Returns array of**
-```js
-//Array of this types of objects
-{
-	"_id":<String>, //object id (should be ignored)
-	"userid":<String>, //follower id
-	"following":<String>, //followed id
-	"created":<Number>, //When the follower followed him 
-	"__v":0
-}
-```
 
 
 
@@ -232,6 +217,20 @@ Object with the information about the room.
 
 Array of user objects.
 
+#### Room muted users
+`GET /room/{roomid}/users/mute`
+
+**Returns**
+
+Array of user objects.
+
+#### Room banned users
+`GET /room/{roomid}/users/ban`
+
+**Returns**
+
+Array of user objects.
+`
 #### Room user details
 `GET /room/{roomid}/users/{userid}`
 
