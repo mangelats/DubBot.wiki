@@ -367,8 +367,8 @@ Array of Songs of the queue (in order).
 `POST room/{roomid}/playlist`
 
 **Form**
- - `type` 'youtube' or 'soundcloud'
- - `fkid` id of the song (depens if it is from souncloud or youtube)
+ - `songType` 'youtube' or 'soundcloud'
+ - `songId` (usually called fkid throw the API) id of the song (depens if it is from souncloud or youtube)
 
 #### Delete song
 `DELETE room/{roomid}/playlist/{songid}`
@@ -376,6 +376,12 @@ Array of Songs of the queue (in order).
 #### Delete all song
 `DELETE room/{roomid}/playlist`
 
+#### Reorder songs
+`POST user/session/room/{roomid}/playlist/order`
+
+**Form**
+
+ - `order[]` id of the song (one for every song).
 
 
 
