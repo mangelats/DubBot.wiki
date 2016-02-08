@@ -400,6 +400,11 @@ Object with information. Once of this is the list of items (result of the search
 
 Song object (obviouly with all the details).
 
+#### Redirect
+`GET song/{songid}/redirect`
+
+**Redirects** to the original song/video (in YouTube or SoundCloud).
+
 
 
 
