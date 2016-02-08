@@ -65,6 +65,7 @@ This page only contains a list of endpoints. The ful reference [can be found her
 ## Song
  - Search `GET /song`
  - Details `GET song/{songid|songfkid}`
+ - Redirect `GET song/{songid}/redirect`
 
 ## Private Messages (AKA conversations)
  - Open `GET /message`
