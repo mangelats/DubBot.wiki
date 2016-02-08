@@ -9,10 +9,9 @@ This page only contains a list of endpoints. The ful reference [can be found her
 ## User
  - Info: `GET /user/{userid|username}`
  - Image: `GET /user/{userid}/image` and `GET /user/{userid}/image/large`
- - Following `GET /user/{userid}/following`
+ - Followers `GET /user/{userid}/following`
  - Follow `POST /user/{userid}/following`
  - Unfollow `DELETE /user/{userid}/following`
- - Followers `GET /user/{userid}/follows`
 
 ## Playlists
  - Playlist list `GET /playlist`
@@ -28,6 +27,8 @@ This page only contains a list of endpoints. The ful reference [can be found her
  - Update room `PUT /room/{roomid}`
  - Room details `GET /room/{roomid|roomUrl}`
  - Room users `GET /room/{roomid}/users`
+ - Room mute users `GET /room/{roomid}/users/mute`
+ - Room banned users `GET /room/{roomid}/users/ban`
  - Room user details `GET /room/{roomid}/users/{userid}`
  - Join room  none (uses PubNub)
  - Leave room `DELETE /room/{roomid}/users`
