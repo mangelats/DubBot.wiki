@@ -448,12 +448,9 @@ Details about the private chat, including the messages (which is why it is used 
  - `time` current time
 
 
-#### Last message
-`GET/message/{conversationid}/read`
+#### Mark message as read
+`POST /message/{conversationid}/read`
 
 **Returns**
 
 The last message (usefull for chat applications efficiency).
-
-#### Mark message as read
-`POST /message/{conversationid}/read`
