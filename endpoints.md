@@ -73,5 +73,4 @@ This page only contains a list of endpoints. The ful reference [can be found her
  - Poll for new messages `GET /new`
  - Details (including messages) `GET/message/{conversationid}`
  - Send PM `POST /message/{conversationid}`
- - Last message `GET/message/{conversationid}/read`
  - Mark message as read `POST /message/{conversationid}/read`
