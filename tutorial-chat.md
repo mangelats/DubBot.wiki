@@ -78,3 +78,5 @@ Now you can already join a room and see what people is saying. I recommend to ma
  - Connect with the bot account to its test room.
  - Join the room with your main account (using a browser)
  - Say something in the room chat
+
+#### [Next: Send messages to the room](https://github.com/copying/DubBot/wiki/tutorial-say)
