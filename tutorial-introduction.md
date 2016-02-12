@@ -3,4 +3,6 @@ This is small tutorial is a step-by-step tutorial. We'll start in how to make th
 
 We'll be using a single project that will be improved by any page.
 
-Are you ready? [Let's start!]()
+Are you ready? [Let's start!](https://github.com/copying/DubBot/wiki/tutorial-setting-up)
+
+#### [Next: Setting Up](https://github.com/copying/DubBot/wiki/tutorial-setting-up)
