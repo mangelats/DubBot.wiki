@@ -16,4 +16,4 @@ Remember no to send messages to the room whithout be sure you joined (use `join`
 ## Summary
 Outside the callbacks only register events, "join" rooms and make commands. Anything else may result in an error.
 
-#### [Next: Implicit conversation](https://github.com/copying/DubBot/wiki/tutorial-implicit-conversation)
+#### [Next: Implicit conversation](https://github.com/copying/DubBot/wiki/tutorial-objects)
