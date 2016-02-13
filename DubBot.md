@@ -5,16 +5,16 @@ This part of the wiki is made for people who programs regularly. In this wiki th
 
 ## Table of contents:
 
-[**DubBot Object**]()
+[**DubBot Object**](https://github.com/copying/DubBot/wiki/DubBot-object)
 
-[**Room Object**]()
+[**Room Object**](https://github.com/copying/DubBot/wiki/Room-object)
 
-[**User Object**]()
+[**User Object**](https://github.com/copying/DubBot/wiki/User-object)
 
-[**Message Object**]()
+[**Message Object**](https://github.com/copying/DubBot/wiki/Message-object)
 
-[**Song Object**]()
+[**Song Object**](https://github.com/copying/DubBot/wiki/Song-object)
 
-[**Conversation Object**]()
+[**Conversation Object**](https://github.com/copying/DubBot/wiki/Conversation-object)
 
-[**Notes**]()
+[**Notes**](https://github.com/copying/DubBot/wiki/ref-notes)
