@@ -12,6 +12,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Implicit conversations](https://github.com/copying/DubBot/wiki/tutorial-implicit-conversations)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Making direct calls to the API](https://github.com/copying/DubBot/wiki/tutorial-api)<br>
 </details>
+
+<details open>
 <summary>[dubtrack protocol](https://github.com/copying/DubBot/wiki/dubtrack-protocol) (any language)</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call reference](https://github.com/copying/DubBot/wiki/dubtrack-call-reference)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call endpoints](https://github.com/copying/DubBot/wiki/endpoints)<br>
