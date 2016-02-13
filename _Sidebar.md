@@ -1,6 +1,6 @@
 [Home](https://github.com/copying/dub-bot/wiki)
 <details open>
-<summary>Tutorial</summary>
+<summary>[Tutorial](https://github.com/copying/DubBot/wiki/tutorial-introduction)</summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](https://github.com/copying/DubBot/wiki/tutorial-introduction)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Setting Up](https://github.com/copying/DubBot/wiki/tutorial-setting-up)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Log in and join a room](https://github.com/copying/DubBot/wiki/tutorial-log-in-join)<br>
