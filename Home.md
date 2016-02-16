@@ -9,5 +9,5 @@ This is a step-by-step toturial of this library. Starting with the basics and en
 #### [DubBot reference](https://github.com/copying/DubBot/wiki/DubBot)
 Contains all the function you can call.
 
-#### [dubtrack.fm HTTP requests reference](https://github.com/copying/DubBot/wiki/dubtrack-protocol)
-Contains all the HTTP requests that can be done to the DubTrack server and how to use them. Also contains all the possible responses.
+#### [dubtrack.fm HTTP requests reference](https://github.com/copying/dubtrack-unofficial-API/)
+I made another project only for this reference. Contains all the dubtrack API reference, including HTTP calls and PubNub objects.
