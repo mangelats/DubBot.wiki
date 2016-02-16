@@ -23,10 +23,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Message Object](https://github.com/copying/DubBot/wiki/Message-object)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Song Object](https://github.com/copying/DubBot/wiki/Song-object)<br>
 </defails>
-
-<details open>
-<summary>[Dubtrack protocol](https://github.com/copying/DubBot/wiki/dubtrack-protocol) (any language)</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call reference](https://github.com/copying/DubBot/wiki/dubtrack-call-reference)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack call endpoints](https://github.com/copying/DubBot/wiki/endpoints)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dubtrack PubNub reference](https://github.com/copying/DubBot/wiki/dubtrack-pubnub-reference)<br>
-</details>
